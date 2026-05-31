@@ -1,0 +1,15 @@
+{
+  "name": "freeclaude",
+  "version": "1.0.0",
+  "description": "Free Claude CLI using OpenRouter",
+  "main": "claude.js",
+  "bin": {
+    "claude": "claude.js"
+  },
+  "scripts": {
+    "start": "node claude.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.3"
+  }
+}
